@@ -7,7 +7,7 @@ TARGET   := $(BUILDDIR)/main
 MAIN     := $(SRCDIR)/main.pas
 
 $(TARGET): $(MAIN)
-	mkdir $(dir $@)
+	mkdir -p $(dir $@)
 	fpc $< -o$@
 
 run: $(TARGET)
